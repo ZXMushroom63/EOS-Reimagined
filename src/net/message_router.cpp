@@ -191,7 +191,7 @@ bool message_router::open_mesh() {
         return false;
     }
     // The mesh port is ephemeral; peers learn it from our advertisement rather than guessing.
-    if (!mesh_.bind(endpoint(ip_any, 0))) {
+    if (!mesh_.bind(endpoint(ip_any, 55790))) {
         return false;
     }
     endpoint local;
