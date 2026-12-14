@@ -145,6 +145,7 @@ add_library(eos_shared SHARED
     src/flat/eos_integratedplatform_flat.cpp
     src/flat/eos_friends_flat.cpp
     src/flat/eos_userinfo_flat.cpp
+    src/flat/eos_rtc_audio_flat.cpp
     src/flat/eos_stubs_flat.cpp
 )
 target_link_libraries(eos_shared PRIVATE eosr_core)
